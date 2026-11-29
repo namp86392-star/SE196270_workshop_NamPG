@@ -1,5 +1,5 @@
 ---
-title: "Tuần 2 (21/9 - 26/9/2026)"
+title: "Tuần 2"
 date: 2026-09-21
 weight: 1
 chapter: false
