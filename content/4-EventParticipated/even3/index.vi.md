@@ -1,8 +1,11 @@
 ---
-title = "Event 3"
-weight = 1
-pre = "<b>4.3. </b>"
+title: "Event 3"
+date: 2026/11/13
+weight: 1
+chapter: false
+pre: " <b> 4.1. </b> "
 ---
+
 
 CLOUD MASTERY 
 
