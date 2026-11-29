@@ -6,6 +6,7 @@ weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
+
 **Time:** 09:00, 26/09/2026
 
 **Location:** 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, Sai Gon Ward, Ho Chi Minh City
