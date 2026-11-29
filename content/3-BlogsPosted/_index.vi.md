@@ -9,12 +9,12 @@ description: "Tổng hợp ba bài blog"
 
 ### [Blog 1 - QUEUES ARE NOT JUST FOR ASYNCHRONOUS PROCESSING – THEY ALSO TEACH SYSTEMS HOW TO WAIT]({{% relref "3-BlogsPosted/3.1-Blog1" %}})
 
-Bài viết làm rõ Multi-AZ, sự khác biệt với Read Replica, cơ chế backup/restore và bốn hướng tối ưu chi phí khi vận hành Amazon RDS.
+Mở rộng góc nhìn về Message Queue, từ một công cụ xử lý bất đồng bộ thành một cơ chế giúp điều tiết tốc độ xử lý giữa các thành phần trong hệ thống.
 
 ### [Blog 2 - PHISHING IN THE AI ERA: WHEN FAKE EMAILS BECOME INCREASINGLY SOPHISTICATED]({{% relref "3-BlogsPosted/3.2-Blog2" %}})
 
-Bài viết giới thiệu ba chiến lược thực tế: tối ưu compute bằng AWS Graviton và Savings Plans, quản lý lưu trữ với S3 Lifecycle, và tự động tắt/mở tài nguyên Dev/Test.
+Phân tích cách AI đang khiến các cuộc tấn công phishing trở nên tinh vi, khó nhận biết và có khả năng mở rộng hơn.
 
 ### [Blog 3 -Amazon GuardDuty – How to Detect Security Threats on AWS?]({{% relref "3-BlogsPosted/3.3-Blog3" %}})
 
-Bài viết phân tích các lớp phòng thủ mạng, bảo vệ ứng dụng và dữ liệu, giám sát bằng CloudWatch/health check, cùng quy trình CI/CD qua GitHub, ECR và ECS.
+Giới thiệu cách Amazon GuardDuty hỗ trợ phát hiện các hoạt động bất thường và mối đe dọa bảo mật trong môi trường AWS.
