@@ -1,8 +1,10 @@
-+++
-title = "Tuần 1"
-weight = 1
-pre = "<b>1.1. </b>"
-+++
+---
+title: "Blog 1"
+date: 2026-09-14
+weight: 1
+chapter: false
+pre: "<b>3.1. </b>"
+---
 
 BÁO CÁO TIẾN ĐỘ HỌC TẬP
 
