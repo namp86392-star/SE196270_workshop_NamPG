@@ -1,3 +1,10 @@
+---
+title: "Blog 2"
+date: 2026-11-29
+weight: 1
+chapter: false
+pre: "<b>3.1. </b>"
+---
 # PHISHING IN THE AI ERA: WHEN FAKE EMAILS BECOME INCREASINGLY SOPHISTICATED
 
 ## 1. Introduction
@@ -39,4 +46,40 @@ The development of AI presents several notable challenges:
 
 This shows that cybersecurity is not only a technological issue but also directly involves human behavior.
 
-##
+## 4. How Can We Prevent Phishing?
+
+To minimize risks, both individuals and organizations need to adopt appropriate security measures.
+
+**For individual users:**
+
+- Carefully check email addresses and sender identities.
+- Avoid rushing to click on suspicious links.
+- Do not provide passwords or sensitive information without proper verification.
+- Verify unusual requests through an independent communication channel.
+
+**For organizations:**
+
+- Implement Multi-Factor Authentication (MFA).
+- Use email protection and threat detection solutions.
+- Apply the Least Privilege principle to limit access permissions.
+- Regularly provide employees with information security awareness training.
+
+In particular, within Cloud environments, identity protection and access control play an important role. A compromised account can create risks for multiple organizational resources and data.
+
+## 5. Personal Perspective
+
+In my opinion, the most concerning issue is not that AI can generate professional-looking phishing emails, but that we are gradually losing the familiar signs that help us distinguish between genuine and fake messages.
+
+In the past, an email containing spelling mistakes or unusual expressions could raise suspicion. However, when AI can generate natural messages that fit different situations, assessing the reliability of a message requires considering more factors.
+
+I believe that in the future, security cannot rely solely on threat detection tools. The ability to verify information, manage identities, and maintain user awareness will remain equally important.
+
+## 6. Conclusion
+
+AI is creating new opportunities in the field of Cybersecurity, but at the same time, it is increasing the complexity of phishing attacks.
+
+Security technologies may become increasingly advanced, but no system can guarantee absolute safety if users lack awareness and caution.
+
+**In the AI era, security is not only about detecting what looks suspicious, but also about verifying what appears trustworthy.**
+
+Link : https://www.facebook.com/groups/awsstudygroupfcj/posts/2352906428807649/?notif_id=1795934842550401&notif_t=group_post_approved&ref=notif
