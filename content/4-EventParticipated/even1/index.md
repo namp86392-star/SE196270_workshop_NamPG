@@ -1,3 +1,9 @@
++++
+title = "Event 1"
+weight = 1
+pre = "<b>4.1. </b>"
++++
+
 # REPORT ON PARTICIPATING IN AWS CLOUD AND AI DAY HANOI 2026 – WATCH PARTY IN HO CHI MINH CITY
 
 ## 1. Event Introduction

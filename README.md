@@ -1,1 +1,24 @@
-# SE196270_workshop_NamPG
+# Internship Report · AWS Cloud Security
+
+This repository contains the actual internship report and a bilingual website based on the layout of the [FCJ workshop sample](https://workshop-sample.awsfcaj.com/). Report content lives in [`content/`](content/); the site uses the MIT-licensed Hugo Learn theme (vendored in [`themes/hugo-theme-learn/`](themes/hugo-theme-learn/)).
+
+The student information fields on the home page are intentionally blank. Sections with no supplied report text show an empty state. They are not filled with sample or invented material.
+
+## Run locally
+
+Install [Hugo 0.134.3](https://github.com/gohugoio/hugo/releases/tag/v0.134.3), then run:
+
+```sh
+hugo server
+```
+
+Open the local URL printed by Hugo. To generate static files, run `hugo --minify`; output is written to `public/` and is ignored by Git.
+
+## Update the report
+
+- Edit English Markdown in `content/**/index.md` or `_index.md`.
+- Edit Vietnamese Markdown in the matching `index.vi.md` or `_index.vi.md`.
+- Add student information only when it is ready to publish; both home page files are `content/_index.md` and `content/_index.vi.md`.
+- If adding a new page without front matter, run `python scripts/prepare_content.py` to add navigation metadata.
+
+The site source is stored on GitHub. This repository does not deploy to AWS.

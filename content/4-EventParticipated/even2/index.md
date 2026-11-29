@@ -1,3 +1,9 @@
++++
+title = "Event 2"
+weight = 2
+pre = "<b>4.2. </b>"
++++
+
 # REPORT ON PARTICIPATING IN THE FIRESIDE CHAT WITH DR. WERNER VOGELS
 
 ## 1. Event Introduction

@@ -1,3 +1,8 @@
++++
+title = "Week 11 Worklog"
+weight = 11
+pre = "<b>1.11. </b>"
++++
 
 # LEARNING PROGRESS REPORT
 

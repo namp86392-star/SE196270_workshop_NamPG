@@ -1,0 +1,37 @@
+baseURL = "https://namp86392-star.github.io/SE196270_workshop_NamPG/"
+title = "Internship Report"
+theme = "hugo-theme-learn"
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
+
+[markup.goldmark.renderer]
+unsafe = true
+
+[params]
+description = "AWS Cloud Security internship report"
+disableLandingPageButton = true
+disableBreadcrumb = false
+showVisitedLinks = true
+themeVariant = "workshop"
+disableAssetsBusting = true
+custom_css = ["css/report.css"]
+
+[outputs]
+home = ["HTML", "RSS", "JSON"]
+
+[languages]
+  [languages.en]
+  languageName = "English"
+  title = "Internship Report"
+  weight = 1
+  [languages.en.params]
+  description = "AWS Cloud Security internship report"
+
+  [languages.vi]
+  languageName = "Tiếng Việt"
+  title = "Báo cáo thực tập"
+  weight = 2
+  [languages.vi.params]
+  description = "Báo cáo thực tập AWS Cloud Security"
+

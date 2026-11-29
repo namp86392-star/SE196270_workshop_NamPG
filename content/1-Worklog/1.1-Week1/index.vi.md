@@ -1,3 +1,9 @@
++++
+title = "Tuần 1"
+weight = 1
+pre = "<b>1.1. </b>"
++++
+
 BÁO CÁO TIẾN ĐỘ HỌC TẬP
 
 Lĩnh vực: AWS Cloud Security

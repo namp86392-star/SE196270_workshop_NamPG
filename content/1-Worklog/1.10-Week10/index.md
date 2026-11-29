@@ -1,3 +1,9 @@
++++
+title = "Week 10 Worklog"
+weight = 10
+pre = "<b>1.10. </b>"
++++
+
 # LEARNING PROGRESS REPORT
 
 **Field: AWS Cloud Security**

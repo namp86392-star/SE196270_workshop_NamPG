@@ -1,0 +1,8 @@
+{{ partial "header.html" . }}
+{{ if .Content }}
+  {{ .Content }}
+{{ else }}
+  <div class="empty-state">{{ if eq .Lang "vi" }}Chưa có nội dung được cung cấp.{{ else }}No content has been provided yet.{{ end }}</div>
+{{ end }}
+{{ partial "footer.html" . }}
+

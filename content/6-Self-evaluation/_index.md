@@ -1,3 +1,9 @@
++++
+title = "Self-Assessment"
+weight = 6
+pre = "<b>6. </b>"
++++
+
 SELF-EVALUATION:
 
 During my internship at AWS, I had the opportunity to gain practical experience, strengthen my professional knowledge, and become familiar with a real working environment. Through assigned tasks, learning about AWS technologies, and participating in professional activities, I gradually improved my working skills, self-learning ability, and problem-solving skills.

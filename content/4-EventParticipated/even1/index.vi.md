@@ -1,3 +1,9 @@
++++
+title = "Sự kiện 1"
+weight = 1
+pre = "<b>4.1. </b>"
++++
+
 # BÁO CÁO THAM GIA AWS CLOUD AND AI DAY HANOI 2026 – WATCH PARTY TP. HỒ CHÍ MINH
 
 ## 1. Giới thiệu sự kiện

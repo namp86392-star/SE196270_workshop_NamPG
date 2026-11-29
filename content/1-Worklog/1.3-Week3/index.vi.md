@@ -1,3 +1,9 @@
++++
+title = "Tuần 3"
+weight = 3
+pre = "<b>1.3. </b>"
++++
+
 # BÁO CÁO TIẾN ĐỘ HỌC TẬP
 
 **Lĩnh vực: AWS Cloud Security**

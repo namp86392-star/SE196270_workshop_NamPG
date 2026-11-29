@@ -1,3 +1,9 @@
++++
+title = "Tuần 4"
+weight = 4
+pre = "<b>1.4. </b>"
++++
+
 # BÁO CÁO TIẾN ĐỘ HỌC TẬP
 
 **Lĩnh vực: AWS Cloud Security**

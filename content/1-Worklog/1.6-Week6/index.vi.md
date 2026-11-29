@@ -1,3 +1,9 @@
++++
+title = "Tuần 6"
+weight = 6
+pre = "<b>1.6. </b>"
++++
+
 # BÁO CÁO TIẾN ĐỘ HỌC TẬP
 
 **Lĩnh vực: AWS Cloud Security**

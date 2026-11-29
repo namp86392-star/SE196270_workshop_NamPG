@@ -1,3 +1,9 @@
++++
+title = "Tự đánh giá"
+weight = 6
+pre = "<b>6. </b>"
++++
+
 TỰ ĐÁNH GIÁ:
 
 Trong suốt thời gian thực tập tại AWS, tôi đã có cơ hội học hỏi, củng cố kiến thức chuyên môn và tiếp cận với môi trường làm việc thực tế. Thông qua các nhiệm vụ được giao, quá trình tìm hiểu công nghệ AWS và tham gia các hoạt động chuyên môn, tôi đã từng bước cải thiện kỹ năng làm việc, khả năng tự học và tư duy giải quyết vấn đề.

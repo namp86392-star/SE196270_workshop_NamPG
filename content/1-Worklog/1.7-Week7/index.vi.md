@@ -1,3 +1,9 @@
++++
+title = "Tuần 7"
+weight = 7
+pre = "<b>1.7. </b>"
++++
+
 # BÁO CÁO TIẾN ĐỘ HỌC TẬP
 
 **Lĩnh vực: AWS Cloud Security**

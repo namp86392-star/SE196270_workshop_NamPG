@@ -1,0 +1,15 @@
+body { font-size: 16px; line-height: 1.65; }
+#sidebar #header #logo { align-items: center; color: #fff; display: flex; gap: .7rem; height: 100%; justify-content: center; text-decoration: none; }
+.brand-mark { color: #ffb454; font-size: 2rem; line-height: 1; }
+.brand-name { font-size: 1.1rem; font-weight: 700; line-height: 1.15; text-align: left; }
+.brand-name small { color: #d8e4f1; font-size: .72rem; font-weight: 500; letter-spacing: .09em; text-transform: uppercase; }
+#body-inner { max-width: 1040px; }
+#body-inner h1 { color: #71839b; }
+#body-inner table:not(.student-info) { display: block; max-width: 100%; overflow-x: auto; }
+#body-inner img { height: auto; max-width: 100%; }
+.student-info { display: table !important; table-layout: fixed; width: 100%; }
+.student-info td:first-child { font-weight: 700; width: 42%; }
+.student-info td:last-child { width: 58%; }
+.empty-state { border-left: 4px solid #97a9bb; color: #58697b; margin: 1.5rem 0; padding: .7rem 1rem; background: #f3f6f9; }
+@media (max-width: 767px) { #body-inner { padding-top: .5rem; } .student-info td:first-child { width: 48%; } .student-info td:last-child { width: 52%; } }
+

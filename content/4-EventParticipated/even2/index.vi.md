@@ -1,3 +1,9 @@
++++
+title = "Sự kiện 2"
+weight = 2
+pre = "<b>4.2. </b>"
++++
+
 # BÁO CÁO THAM GIA SỰ KIỆN FIRESIDE CHAT WITH DR. WERNER VOGELS
 
 ## 1. Giới thiệu sự kiện
