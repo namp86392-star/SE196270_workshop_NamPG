@@ -42,5 +42,6 @@ In addition, I will actively participate in technology events, work on personal 
 AWS Cloud and AI Day Hanoi 2026 was a valuable experience that helped me expand my knowledge and gain a broader understanding of current technology trends.
 
 Through this event, I realized the importance of combining theoretical knowledge with practical experience and continuously learning about new technologies to better prepare myself for my future career.
+
 <img width="500" height="700" alt="image" src="https://github.com/user-attachments/assets/bb7f0aa1-59c0-4ced-9077-c39938bfb26b" />
 <img width="500" height="700" alt="image" src="https://github.com/user-attachments/assets/fe4c1267-19a5-4795-a565-90176a051ae1" />
