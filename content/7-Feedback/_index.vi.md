@@ -6,18 +6,6 @@ chapter: false
 pre: " <b> 7. </b> "
 ---
 
-> Dưới đây là những chia sẻ và đóng góp của tôi sau quá trình tham gia **Workforce Bootcamp - First Cloud AI Journey** và thực hiện dự án **LumaLearn** trong kỳ thực tập từ **14/09/2026** đến **14/12/2026**.
-
-### Đánh giá chung
-
----
-title: "Chia sẻ, đóng góp ý kiến"
-date: 2026-08-06
-weight: 7
-chapter: false
-pre: " <b> 7. </b> "
----
-
 > Dưới đây là những chia sẻ và đóng góp của tôi sau quá trình tham gia chương trình thực tập và Workforce Bootcamp - First Cloud AI Journey.
 
 ### Đánh giá chung
