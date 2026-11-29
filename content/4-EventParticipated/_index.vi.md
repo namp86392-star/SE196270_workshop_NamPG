@@ -7,7 +7,7 @@ pre: " <b> 4. </b> "
 
 Trong quá trình thực tập, em đã tham gia các sự kiện sau, mỗi sự kiện là một trải nghiệm đáng nhớ với những kiến thức mới và bổ ích.
 
-### [Event 1](4.1-Event1/)
+### [Event 1](even1/)
 &emsp;**Tên sự kiện:** AWS Cloud and AI Day Hanoi 2026
 
 &emsp;**Thời gian:** 09:00 ngày 29/9/2026
@@ -16,7 +16,7 @@ Trong quá trình thực tập, em đã tham gia các sự kiện sau, mỗi s�
 
 &emsp;**Vai trò trong sự kiện:** Người tham dự
 
-### [Event 2](4.2-Event2/)
+### [Event 2](even2/)
 &emsp;**Tên sự kiện:**  FIRESIDE CHAT WITH DR. WERNER VOGELS
 
 &emsp;**Thời gian:** 09:00 ngày 2/10/2026
@@ -25,7 +25,7 @@ Trong quá trình thực tập, em đã tham gia các sự kiện sau, mỗi s�
 
 &emsp;**Vai trò trong sự kiện:** Người tham dự
 
-### [Event 3](4.3-Event3/)
+### [Event 3](even3/)
 &emsp;**Tên sự kiện:** Cloud mastery
 
 &emsp;**Thời gian:** 09:00 ngày 13/11/2026
