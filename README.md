@@ -2,6 +2,8 @@
 
 This repository contains the actual internship report and a bilingual website based on the layout of the [FCJ workshop sample](https://workshop-sample.awsfcaj.com/). Report content lives in [`content/`](content/); the site uses the MIT-licensed Hugo Learn theme (vendored in [`themes/hugo-theme-learn/`](themes/hugo-theme-learn/)).
 
+The AWS logo in `static/images/aws-logo.svg` comes from the linked sample and remains an AWS trademark; it is separate from the theme's MIT license.
+
 View the website at <https://namp86392-star.github.io/SE196270_workshop_NamPG/>. GitHub Pages publishes the Hugo build from `main`.
 
 The student information fields on the home page are intentionally blank. Sections with no supplied report text show an empty state. They are not filled with sample or invented material.
