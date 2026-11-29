@@ -1,5 +1,5 @@
 ---
-title: "Blog 1"
+title: "Tuần 1"
 date: 2026-09-14
 weight: 1
 chapter: false
