@@ -1,9 +1,10 @@
-+++
-title = "Tuần 2"
-weight = 2
+---
+title: "Tuần 2 
+date: 2026-09-21
+weight: 2
 chapter: false
-pre = "<b>1.2. </b>"
-+++
+pre: "<b>1.2.</b>"
+---
 
 # **BÁO CÁO TIẾN ĐỘ HỌC TẬP**
 
