@@ -7,11 +7,11 @@ pre: " <b> 3. </b> "
 description: "Tổng hợp ba bài blog"
 ---
 
-### [Blog 1 - QUEUES ARE NOT JUST FOR ASYNCHRONOUS PROCESSING – THEY ALSO TEACH SYSTEMS HOW TO WAIT]({{% relref "3-BlogsPosted/3.1-Blog1" %}})
+### [Blog 1 - Queue không chỉ để xử lý bất đồng bộ – Nó còn là cách để hệ thống biết chờ đợi]({{% relref "3-BlogsPosted/3.1-Blog1" %}})
 
 Mở rộng góc nhìn về Message Queue, từ một công cụ xử lý bất đồng bộ thành một cơ chế giúp điều tiết tốc độ xử lý giữa các thành phần trong hệ thống.
 
-### [Blog 2 - PHISHING IN THE AI ERA: WHEN FAKE EMAILS BECOME INCREASINGLY SOPHISTICATED]({{% relref "3-BlogsPosted/3.2-Blog2" %}})
+### [Blog 2 - Phishing trong thời đại AI – Khi email giả mạo ngày càng tinh vi]({{% relref "3-BlogsPosted/3.2-Blog2" %}})
 
 Phân tích cách AI đang khiến các cuộc tấn công phishing trở nên tinh vi, khó nhận biết và có khả năng mở rộng hơn.
 
