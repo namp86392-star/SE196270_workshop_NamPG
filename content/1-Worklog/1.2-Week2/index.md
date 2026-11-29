@@ -1,8 +1,10 @@
-+++
-title = "Week 2 Worklog"
-weight = 2
-pre = "<b>1.2. </b>"
-+++
+---
+title: "Week 2 (21/9 - 26/9/2026)"
+date: 2026-09-21
+weight: 1
+chapter: false
+pre: "<b>1.2.</b>"
+---
 
 # LEARNING PROGRESS REPORT
 
