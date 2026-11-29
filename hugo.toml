@@ -14,7 +14,7 @@ disableLandingPageButton = true
 disableBreadcrumb = false
 showVisitedLinks = true
 themeVariant = "workshop"
-disableAssetsBusting = true
+disableAssetsBusting = false
 custom_css = ["css/report.css"]
 
 [outputs]
