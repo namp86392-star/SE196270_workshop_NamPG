@@ -4,21 +4,29 @@ title = "Báo cáo thực tập"
 
 # Báo cáo thực tập
 
-## Thông tin sinh viên
+### Thông tin sinh viên:
 
-<table class="student-info"><tbody>
-<tr><td>Họ và tên</td><td></td></tr>
-<tr><td>Số điện thoại</td><td></td></tr>
-<tr><td>Email</td><td></td></tr>
-<tr><td>Trường đại học</td><td></td></tr>
-<tr><td>Ngành học</td><td></td></tr>
-<tr><td>Lớp</td><td></td></tr>
-<tr><td>Đơn vị thực tập</td><td></td></tr>
-<tr><td>Vị trí thực tập</td><td></td></tr>
-<tr><td>Thời gian thực tập</td><td></td></tr>
-</tbody></table>
+  **Họ và tên:** Phạm Giang Nam
 
-## Nội dung báo cáo
+  **Mã số sinh viên:** SE196270
+
+  **Số điện thoại:** 0824250904
+
+  **Email:** [namp86392@gmail.com](mailto:namp86392@gmail.com)
+
+  **Trường:** FPT University
+
+  **Chuyên ngành:** Information Assurance
+
+  **Công ty thực tập:** Amazon Web Services Viet Nam Company Limited
+
+  **Vị trí thực tập:** Workforce Bootcamp - First Cloud AI Journey
+
+  **Thời gian thực tập:** Từ 14/9/2026 đến 14/12/2026
+
+{{< student-profile >}}
+
+### Nội dung báo cáo
 
 1. [Nhật ký thực tập]({{< relref "1-Worklog" >}})
 2. [Đề xuất]({{< relref "2-Proposal" >}})

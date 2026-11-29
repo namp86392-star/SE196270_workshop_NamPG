@@ -6,7 +6,7 @@ The AWS logo in `static/images/aws-logo.svg` comes from the linked sample and re
 
 View the website at <https://namp86392-star.github.io/SE196270_workshop_NamPG/>. GitHub Pages publishes the Hugo build from `main`.
 
-The student information fields on the home page are intentionally blank. Sections with no supplied report text show an empty state. They are not filled with sample or invented material.
+The home page uses the student details and portrait supplied by the report author. Sections with no supplied report text show an empty state. They are not filled with sample or invented material.
 
 ## Run locally
 
@@ -22,7 +22,7 @@ Open the local URL printed by Hugo. To generate static files, run `hugo --minify
 
 - Edit English Markdown in `content/**/index.md` or `_index.md`.
 - Edit Vietnamese Markdown in the matching `index.vi.md` or `_index.vi.md`.
-- Add student information only when it is ready to publish; both home page files are `content/_index.md` and `content/_index.vi.md`.
+- Update student information in both home page files, `content/_index.md` and `content/_index.vi.md`. The portrait is `static/images/student-profile.png`.
 - If adding a new page without front matter, run `python scripts/prepare_content.py` to add navigation metadata.
 
 The site source is stored on GitHub. This repository does not deploy to AWS.

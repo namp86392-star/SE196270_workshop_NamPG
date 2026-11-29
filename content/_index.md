@@ -4,21 +4,29 @@ title = "Internship Report"
 
 # Internship Report
 
-## Student Information
+### Student Information:
 
-<table class="student-info"><tbody>
-<tr><td>Full Name</td><td></td></tr>
-<tr><td>Phone Number</td><td></td></tr>
-<tr><td>Email</td><td></td></tr>
-<tr><td>University</td><td></td></tr>
-<tr><td>Major</td><td></td></tr>
-<tr><td>Class</td><td></td></tr>
-<tr><td>Internship Company</td><td></td></tr>
-<tr><td>Internship Position</td><td></td></tr>
-<tr><td>Internship Duration</td><td></td></tr>
-</tbody></table>
+  **Full Name:** Phạm Giang Nam
 
-## Report Content
+  **Student ID:** SE196270
+
+  **Phone Number:** 0824250904
+
+  **Email:** [namp86392@gmail.com](mailto:namp86392@gmail.com)
+
+  **University:** FPT University
+
+  **Major:** Information Assurance
+
+  **Internship Company:** Amazon Web Services Viet Nam Company Limited
+
+  **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
+
+  **Internship Duration:** From 14/9/2026 to 14/12/2026
+
+{{< student-profile >}}
+
+### Report Content
 
 1. [Worklog]({{< relref "1-Worklog" >}})
 2. [Proposal]({{< relref "2-Proposal" >}})
