@@ -1,8 +1,10 @@
-+++
-title = "Event 2"
-weight = 2
-pre = "<b>4.2. </b>"
-+++
+---
+title: "Event 2"
+date: 2026/10/2
+weight: 1
+chapter: false
+pre: " <b> 4.1. </b> "
+---
 
 # REPORT ON PARTICIPATING IN THE FIRESIDE CHAT WITH DR. WERNER VOGELS
 
