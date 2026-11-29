@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-### Event Name: FCAJ Community Day
+### Event Name: Cloud mastery
 
 **Time:** 09:00, 13/11/2026
 
