@@ -33,3 +33,12 @@ During my internship, I had the opportunity to attend the following events. Each
 &emsp;**Location:** 26th Floor, Bitexco Building, No. 02 Hai Trieu Street, Sai Gon Ward, Ho Chi Minh City
 
 &emsp;**Role in the Event:** Attendee
+
+### [Event 4](even4/)
+&emsp;**Event Name:**  CMC GLOBAL x VIETAWS-THE THINKING BEHIND BUILDING THE BOT
+
+&emsp;**Date and Time:** 09:00, September 26, 2026
+
+&emsp;**Location:** 26th Floor, Bitexco Building, No. 02 Hai Trieu Street, Sai Gon Ward, Ho Chi Minh City
+
+&emsp;**Role in the Event:** Attendee
