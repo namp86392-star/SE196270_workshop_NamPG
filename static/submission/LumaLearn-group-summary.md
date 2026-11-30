@@ -1,7 +1,5 @@
 # LumaLearn — Group project summary / Tóm tắt dự án nhóm
 
-Architecture file / File kiến trúc: LumaLearn-architecture.xml (editable draw.io XML).
-
 ## English
 
 ### Problem Statement
@@ -26,7 +24,6 @@ An attached Lightsail static IP provides a stable public endpoint. Let's Encrypt
 
 - The design is a single-instance, single-AZ deployment. It has no automatic failover or automatic backup; snapshots or secure exports of the H2 file and uploads are needed before relying on persistent user data.
 - Java services bind to loopback. Public exposure is limited to the web endpoint and required callback routes; SSH is used for administration. OTP routes have request-rate limits.
-- The architecture XML is the original draw.io design with embedded icons for its nodes. It is the authoritative editable diagram for this summary.
 
 ### Cost
 
@@ -58,7 +55,6 @@ Một static IP gắn với Lightsail tạo địa chỉ truy cập ổn định
 
 - Thiết kế chỉ có một máy và một Availability Zone, chưa có chuyển đổi dự phòng hoặc sao lưu tự động. Cần snapshot hoặc xuất tệp H2 và uploads tới nơi lưu trữ an toàn trước khi phụ thuộc vào dữ liệu người dùng.
 - Các dịch vụ Java chỉ lắng nghe trên loopback. Chỉ web và các endpoint callback cần thiết được đưa ra ngoài; SSH phục vụ quản trị. Các tuyến OTP có giới hạn tần suất yêu cầu.
-- File XML là sơ đồ draw.io gốc, có icon nhúng ở các nút và có thể chỉnh sửa. Đây là sơ đồ kiến trúc đi kèm bản tóm tắt.
 
 ### Chi phí (Cost)
 
