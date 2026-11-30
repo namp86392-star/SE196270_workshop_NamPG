@@ -16,7 +16,7 @@ An attached Lightsail static IP provides a stable public endpoint. Let's Encrypt
 
 ### End-to-end Workflow
 
-1. A developer builds and tests both Maven applications, producing two JAR files. SCP and SSH upload the artifacts; install.sh replaces the JARs, restarts systemd services, and checks their health.
+1. A developer packages both Maven applications, producing two JAR files. The current packaging script uses `-DskipTests`; test results must be recorded separately. The script prints SHA-256 hashes of the artifacts. SCP and SSH upload the JARs; `install.sh` replaces them, restarts the systemd services, and checks their health.
 2. A learner opens the site over HTTPS. Nginx forwards ordinary web requests to the frontend. The frontend calls the backend over the instance's loopback interface; the backend reads and writes the H2 database.
 3. During signup or password recovery, the backend sends an OTP through Gmail SMTP. After login, learners can browse courses and track learning progress; instructors manage course material and uploads, and administrators use role-based management views.
 4. At checkout, the browser follows a signed VNPay sandbox URL. VNPay sends an IPN to the backend endpoint. The backend verifies the notification and records the payment outcome in H2. The signed checkout URL and IPN handling have been checked, but a complete test-card transaction and browser return remain unverified.
@@ -48,7 +48,7 @@ Một static IP gắn với Lightsail tạo địa chỉ truy cập ổn định
 
 ### Luồng đầu cuối (End-to-end Workflow)
 
-1. Lập trình viên build và kiểm thử hai ứng dụng bằng Maven, tạo hai tệp JAR. SCP và SSH chuyển artifact lên máy; install.sh thay JAR, khởi động lại dịch vụ systemd và kiểm tra sức khỏe.
+1. Lập trình viên đóng gói hai ứng dụng bằng Maven, tạo hai tệp JAR. Script đóng gói hiện dùng `-DskipTests`; kết quả kiểm thử cần được ghi nhận riêng. Script in mã băm SHA-256 của các artifact. SCP và SSH chuyển JAR lên máy; `install.sh` thay JAR, khởi động lại các dịch vụ systemd và kiểm tra sức khỏe.
 2. Học viên truy cập web qua HTTPS. Nginx chuyển yêu cầu web thường tới frontend. Frontend gọi backend qua loopback; backend đọc và ghi cơ sở dữ liệu H2.
 3. Khi đăng ký hoặc khôi phục mật khẩu, backend gửi OTP qua Gmail SMTP. Sau đăng nhập, học viên xem khóa học và tiến độ; giảng viên quản lý nội dung và tệp tải lên; quản trị viên sử dụng giao diện quản lý theo vai trò.
 4. Khi thanh toán, trình duyệt đi tới URL VNPay sandbox đã ký. VNPay gửi IPN tới backend; backend xác minh và ghi kết quả vào H2. URL thanh toán đã ký và xử lý IPN đã được kiểm tra, nhưng giao dịch thẻ thử nghiệm hoàn chỉnh cùng luồng trả về trình duyệt chưa được xác minh.
