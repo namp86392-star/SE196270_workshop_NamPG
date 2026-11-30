@@ -56,4 +56,9 @@ Hiểu được cách CloudWatch Logs hỗ trợ theo dõi hoạt động hệ t
 
 **Kết quả đạt được:**
 
-Củng cố kiến thức về Amazon CloudWatch, hiểu được cách sử dụng các công cụ giám sát để
+Củng cố kiến thức về Amazon CloudWatch, hiểu cách sử dụng các công cụ giám sát để theo dõi hiệu năng hệ thống và hỗ trợ nhận biết vấn đề trong môi trường AWS.
+
+### Tài liệu tham khảo
+
+- [Amazon CloudWatch Lab – The First Cloud Journey](https://000008.awsfcaj.com/)
+- [Khám phá các dịch vụ AWS – The First Cloud Journey](https://cloudjourney.awsfcaj.com/1-explore/)
