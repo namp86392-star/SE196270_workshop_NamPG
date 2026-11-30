@@ -31,6 +31,9 @@ html[lang="vi"] h6 { letter-spacing: normal; }
 #body-inner table { display: block; max-width: 100%; overflow-x: auto; }
 #body-inner img { height: auto; max-width: 100%; }
 .student-profile { display: block; height: auto !important; max-width: 100% !important; width: 260px !important; }
+.architecture-figure { margin: 1.5rem 0 2rem; }
+.architecture-figure img { display: block; width: 100%; height: auto; border: 1px solid #dce3ed; border-radius: 6px; }
+.architecture-figure figcaption { color: #58697b; font-size: .9rem; margin-top: .6rem; }
 .empty-state { border-left: 4px solid #97a9bb; color: #58697b; margin: 1.5rem 0; padding: .7rem 1rem; background: #f3f6f9; }
 @media (max-width: 767px) { #body-inner { padding-top: .5rem; } }
 

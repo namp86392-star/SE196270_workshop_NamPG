@@ -1,0 +1,17 @@
+{{ $isVietnamese := eq .Page.Language.Lang "vi" }}
+<figure class="architecture-figure">
+  <a href="{{ "submission/LumaLearn-architecture.xml" | relURL }}" download>
+    <img
+      src="{{ "images/lumalearn-aws-architecture.png" | relURL }}"
+      alt="{{ if $isVietnamese }}Sơ đồ kiến trúc AWS Lightsail của LumaLearn với icon cho từng thành phần{{ else }}LumaLearn AWS Lightsail architecture with an icon for each component{{ end }}"
+      loading="lazy"
+      width="1519"
+      height="993">
+  </a>
+  <figcaption>
+    {{ if $isVietnamese }}Tải file nộp nhóm:{{ else }}Download the group submission files:{{ end }}
+    <a href="{{ "submission/LumaLearn-group-summary.md" | relURL }}" download>Markdown (.md)</a>
+    ·
+    <a href="{{ "submission/LumaLearn-architecture.xml" | relURL }}" download>draw.io XML (.xml)</a>
+  </figcaption>
+</figure>

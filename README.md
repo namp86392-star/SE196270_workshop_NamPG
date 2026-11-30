@@ -26,3 +26,7 @@ Open the local URL printed by Hugo. To generate static files, run `hugo --minify
 - If adding a new page without front matter, run `python scripts/prepare_content.py` to add navigation metadata.
 
 The site source is stored on GitHub. This repository does not deploy to AWS.
+
+## Group project submission
+
+The bilingual Proposal describes the LumaLearn AWS Lightsail design. The two files for the group submission are [`static/submission/LumaLearn-group-summary.md`](static/submission/LumaLearn-group-summary.md) (Problem Statement, Proposed Solution, End-to-end Workflow, Additional, Cost in English and Vietnamese) and [`static/submission/LumaLearn-architecture.xml`](static/submission/LumaLearn-architecture.xml) (editable draw.io architecture with embedded icons). The Proposal pages also show a PNG preview of that same diagram. Submit the Markdown and XML files through the course submission link; publishing them in this repository does not submit the assignment automatically.
