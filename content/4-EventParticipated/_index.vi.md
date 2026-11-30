@@ -34,7 +34,7 @@ Trong quá trình thực tập, em đã tham gia các sự kiện sau, mỗi s�
 
 &emsp;**Vai trò trong sự kiện:** Người tham dự
 
-### [Event 4](even4/)
+### [Event 4](4.4-even4/)
 &emsp;**Tên sự kiện:**  CMC GLOBAL x VIETAWS-THE THINKING BEHIND BUILDING THE BOT
 
 &emsp;**Thời gian:** 09:00 ngày 26/9/2026

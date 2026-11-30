@@ -15,6 +15,6 @@ Mở rộng góc nhìn về Message Queue, từ một công cụ xử lý bất 
 
 Phân tích cách AI đang khiến các cuộc tấn công phishing trở nên tinh vi, khó nhận biết và có khả năng mở rộng hơn.
 
-### [Blog 3 -Amazon GuardDuty – How to Detect Security Threats on AWS?]({{% relref "3-BlogsPosted/3.3-Blog3" %}})
+### [Blog 3 - Amazon GuardDuty phát hiện mối đe dọa trên AWS như thế nào?]({{% relref "3-BlogsPosted/3.3-Blog3" %}})
 
 Giới thiệu cách Amazon GuardDuty hỗ trợ phát hiện các hoạt động bất thường và mối đe dọa bảo mật trong môi trường AWS.

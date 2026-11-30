@@ -1,9 +1,9 @@
 ---
-title: "Event 2"
+title: "Fireside Chat with Dr. Werner Vogels"
 date: 2026/10/2
-weight: 1
+weight: 2
 chapter: false
-pre: " <b> 4.1. </b> "
+pre: " <b> 4.2. </b> "
 ---
 
 

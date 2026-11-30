@@ -3,33 +3,31 @@ title: "Tuần 1"
 date: 2026-09-14
 weight: 1
 chapter: false
-pre: "<b>3.1. </b>"
+pre: "<b>1.1. </b>"
 ---
 
-BÁO CÁO TIẾN ĐỘ HỌC TẬP
+# Báo cáo tiến độ học tập
 
-Lĩnh vực: AWS Cloud Security
+**Lĩnh vực:** AWS Cloud Security
 
-TUẦN 0 - Làm quen với các thành viên AWS,tạo tài khoản AWS free tier
+## Tuần 0 – Làm quen
 
-TUẦN 1 – Tìm hiểu tổng quan về AWS và Cloud Security
+Làm quen với các thành viên AWS và tạo tài khoản AWS Free Tier.
 
-Nội dung thực hiện:
+## Tuần 1 – Tổng quan AWS và Cloud Security
 
-Tìm hiểu tổng quan về điện toán đám mây (Cloud Computing), các mô hình dịch vụ IaaS, PaaS và SaaS.
+### Nội dung thực hiện
 
-Nghiên cứu hệ sinh thái AWS và chức năng của một số dịch vụ cơ bản như EC2, S3, VPC và IAM.
+- Tìm hiểu điện toán đám mây và các mô hình dịch vụ IaaS, PaaS, SaaS.
+- Nghiên cứu hệ sinh thái AWS và các dịch vụ cơ bản EC2, S3, VPC, IAM.
+- Tìm hiểu Cloud Security và những vấn đề bảo mật thường gặp trong môi trường đám mây.
+- Nghiên cứu AWS Shared Responsibility Model.
 
-Tìm hiểu khái niệm Cloud Security, các vấn đề bảo mật thường gặp trong môi trường điện toán đám mây.
-
-Nghiên cứu mô hình AWS Shared Responsibility Model.
-
-Kết quả đạt được:
+### Kết quả đạt được
 
 Nắm được kiến thức tổng quan về AWS, hiểu được vai trò của bảo mật trong môi trường Cloud và xác định được các nhóm kiến thức cần tập trung nghiên cứu trong lĩnh vực Cloud Security.
 
-Tài liệu tham khảo:
+### Tài liệu tham khảo
 
-https://docs.aws.amazon.com/whitepapers/latest/aws-overview/introduction.html
-
-https://aws.amazon.com/compliance/shared-responsibility-model/
+- [Tổng quan AWS](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/introduction.html)
+- [Mô hình trách nhiệm chia sẻ của AWS](https://aws.amazon.com/compliance/shared-responsibility-model/)

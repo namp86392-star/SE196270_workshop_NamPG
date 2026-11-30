@@ -37,4 +37,4 @@ To objectively evaluate my internship performance, I would like to assess myself
 
 ### Conclusion
 
-Overall, I believe that my internship experience was satisfactory and brought positive results. It helped me better understand the real working environment and recognize both my strengths and weaknesses. In the future, I will continue learning, improving my skills, and gaining
+Overall, I believe that my internship experience was satisfactory and brought positive results. It helped me better understand the real working environment and recognize both my strengths and weaknesses. I will continue learning, improving my skills, and gaining practical experience to prepare for work after graduation.

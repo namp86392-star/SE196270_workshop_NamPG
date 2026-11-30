@@ -1,5 +1,5 @@
 ---
-title: "Event 1"
+title: "AWS Cloud and AI Day Hanoi 2026"
 date: 2026/9/29
 weight: 1
 chapter: false
@@ -43,5 +43,7 @@ AWS Cloud and AI Day Hanoi 2026 was a valuable experience that helped me expand 
 
 Through this event, I realized the importance of combining theoretical knowledge with practical experience and continuously learning about new technologies to better prepare myself for my future career.
 
-<img width="500" height="700" alt="image" src="https://github.com/user-attachments/assets/bb7f0aa1-59c0-4ced-9077-c39938bfb26b" />
-<img width="500" height="700" alt="image" src="https://github.com/user-attachments/assets/fe4c1267-19a5-4795-a565-90176a051ae1" />
+<img width="300" height="400" alt="AWS Cloud and AI Day watch party photo" src="https://github.com/user-attachments/assets/442d9005-ccc0-4a39-9aef-3904b32ce7a4" />
+
+<img width="500" height="700" alt="First AWS Cloud and AI Day event photo" src="https://github.com/user-attachments/assets/bb7f0aa1-59c0-4ced-9077-c39938bfb26b" />
+<img width="500" height="700" alt="Second AWS Cloud and AI Day event photo" src="https://github.com/user-attachments/assets/fe4c1267-19a5-4795-a565-90176a051ae1" />

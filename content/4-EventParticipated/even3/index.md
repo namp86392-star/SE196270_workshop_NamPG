@@ -1,9 +1,9 @@
 ---
-title: "Event 3"
+title: "Cloud Mastery"
 date: 2026/11/13
-weight: 1
+weight: 3
 chapter: false
-pre: " <b> 4.1. </b> "
+pre: " <b> 4.3. </b> "
 ---
 
 ### Event Name: Cloud mastery
@@ -15,6 +15,6 @@ pre: " <b> 4.1. </b> "
 **Role:** Attendee
 
 
-<img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/167b1ff0-d0ff-462b-a357-ac382f9ec703" />
+<img width="700" height="500" alt="Cloud Mastery event photo" src="https://github.com/user-attachments/assets/167b1ff0-d0ff-462b-a357-ac382f9ec703" />
 
 

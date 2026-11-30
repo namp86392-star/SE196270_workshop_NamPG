@@ -1,9 +1,9 @@
 ---
 title: "Blog 3"
 date: 2026-11-29
-weight: 1
+weight: 3
 chapter: false
-pre: "<b>3.1. </b>"
+pre: "<b>3.3. </b>"
 ---
 # Amazon GuardDuty – Làm thế nào để phát hiện những mối đe dọa bảo mật trên AWS?
 
