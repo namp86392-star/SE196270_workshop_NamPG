@@ -4,38 +4,22 @@ weight = 5
 pre = "<b>5. </b>"
 +++
 
-# AWS Cloud Security: Ghi chép thực hành cho Workshop
+# Triển khai LumaLearn trên AWS
 
-Trang này tổng hợp các nội dung AWS đã thực hành trong [Nhật ký thực tập]({{% relref "1-Worklog" %}}). Đây là phần tóm tắt học tập và bài lab cho mục Workshop; các ghi chép gốc chưa nêu ngày tổ chức, đơn vị tổ chức, người tham dự hoặc kết quả thuyết trình của một buổi workshop riêng.
+Workshop này theo bố cục của [mẫu triển khai EduFlow](https://l1nkinpark.github.io/EduFlowPlatform/5-workshop/) và trình bày **kiến trúc Lightsail thực tế của LumaLearn**. Ứng dụng sử dụng một máy Lightsail, Nginx, hai dịch vụ Spring Boot, cơ sở dữ liệu H2 trên ổ đĩa và lưu trữ tệp cục bộ. Website báo cáo được xuất bản riêng bằng GitHub Pages.
 
-## Mục tiêu học tập
+## Tóm tắt triển khai
 
-- Hiểu cách AWS kiểm soát danh tính, truy cập mạng, tài nguyên máy chủ, dữ liệu và khóa mã hóa.
-- Thực hành những bài lab được ghi trong nhật ký hằng tuần và giải thích mục đích bảo mật của từng dịch vụ.
-- Liên hệ việc giám sát và kiểm soát lưu lượng web với an toàn của ứng dụng trên cloud.
-
-## Lộ trình thực hành
-
-| Nhật ký | Chủ đề và hoạt động đã ghi nhận |
+| Hạng mục | Kết quả đã ghi nhận hoặc kiểm tra |
 | --- | --- |
-| [Tuần 2]({{% relref "1-Worklog/1.2-Week2" %}}) | IAM User, Role, Policy và quản lý quyền truy cập |
-| [Tuần 3]({{% relref "1-Worklog/1.3-Week3" %}}) | Cấu trúc VPC và bảo mật mạng |
-| [Tuần 4]({{% relref "1-Worklog/1.4-Week4" %}}) | Amazon EC2 và bảo mật máy chủ |
-| [Tuần 6]({{% relref "1-Worklog/1.6-Week6" %}}) | Amazon S3 và bảo mật dữ liệu |
-| [Tuần 7]({{% relref "1-Worklog/1.7-Week7" %}}) | CloudWatch Metrics, Logs và Alarms |
-| [Tuần 8]({{% relref "1-Worklog/1.8-Week8" %}}) | AWS CLI và quản lý tài nguyên |
-| [Tuần 9]({{% relref "1-Worklog/1.9-Week9" %}}) | IAM Permission Boundary và quyền truy cập hiệu lực |
-| [Tuần 10]({{% relref "1-Worklog/1.10-Week10" %}}) | AWS WAF, Web ACL và cơ chế xử lý Rule |
-| [Tuần 11]({{% relref "1-Worklog/1.11-Week11" %}}) | AWS KMS và quản lý khóa mã hóa |
+| Ứng dụng | [LumaLearn qua HTTPS](https://34.232.188.124/) |
+| Khu vực và máy chủ | `us-east-1`; một máy Amazon Lightsail Linux, 2 vCPU, RAM 2 GB, SSD 60 GB |
+| Trang web công khai | Trang chủ, danh mục khóa học, đăng nhập và giới thiệu trả HTTP `200` ngày 30/11/2026; [bằng chứng HTTP](https://namp86392-star.github.io/SE196270_workshop_NamPG/evidence/lumalearn-http-2026-11-30.json) |
+| Dịch vụ ứng dụng | Nginx chuyển đến frontend `127.0.0.1:8080`; backend REST chạy ở `127.0.0.1:8888` |
+| Dữ liệu | Cơ sở dữ liệu tệp H2 và tệp khóa học trên ổ đĩa máy |
+| Triển khai | Maven đóng gói hai JAR; script dùng SCP/SSH cài đặt thành dịch vụ `systemd` |
+| Tích hợp | Đã cấu hình OTP Gmail SMTP và VNPay sandbox; chưa xác minh giao dịch thẻ thử nghiệm hoàn chỉnh |
 
-## Bài thực hành tiêu biểu: IAM Permission Boundary
+Bằng chứng HTTP chỉ xác minh các trang công khai. Ghi chép triển khai ứng dụng có kết quả đăng nhập theo vai trò, truy cập API nội bộ, gửi OTP, tạo URL thanh toán thử nghiệm có chữ ký và kiểm tra chữ ký IPN; các kiểm tra đó không được chạy lại trong lần kiểm tra trang công khai nêu trên.
 
-[Nhật ký tuần 9]({{% relref "1-Worklog/1.9-Week9" %}}) ghi lại bài thực hành giới hạn quyền tối đa của IAM User hoặc Role. Các bước gồm tìm hiểu Identity-based Policy và Permission Boundary, thiết lập Boundary theo [bài lab First Cloud Journey](https://000030.awsfcaj.com/), quan sát thay đổi quyền truy cập và so sánh quyền hiệu lực với quyền do Policy cấp. Kết quả đã ghi là hiểu rằng quyền truy cập hiệu lực phải được cả Policy cấp quyền và Boundary cho phép. Bài thực hành minh họa nguyên tắc cấp quyền tối thiểu.
-
-## Sự kiện học tập liên quan
-
-[Buổi xem chung AWS Cloud and AI Day Hanoi tại TP. Hồ Chí Minh]({{% relref "4-EventParticipated/even1" %}}) và [Cloud Mastery]({{% relref "4-EventParticipated/even3" %}}) được ghi riêng trong mục Event, kèm thông tin và ảnh hiện có. Các sự kiện này là hoạt động học tập liên quan; nhật ký không ghi rằng chuỗi bài lab trên đã được trình bày tại các sự kiện đó.
-
-## Tài liệu và kết quả
-
-Các trang Worklog liên kết ở trên là nguồn chính cho hoạt động và kết quả; mỗi trang dẫn tới tài liệu lab First Cloud Journey tương ứng. Nội dung hiện có chưa bao gồm slide workshop riêng, danh sách người tham dự hoặc video trình diễn.
+{{< children description="true" >}}

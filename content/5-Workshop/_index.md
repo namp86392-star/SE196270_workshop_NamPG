@@ -4,38 +4,22 @@ weight = 5
 pre = "<b>5. </b>"
 +++
 
-# AWS Cloud Security: Hands-on Workshop Notes
+# Deploying LumaLearn on AWS
 
-This page brings together the practical AWS topics recorded in my [Worklog]({{% relref "1-Worklog" %}}). It is a study and lab summary for the Workshop section; the source entries do not state a separate workshop date, organizer, audience, or presentation result.
+This workshop follows the structure of the [EduFlow deployment example](https://l1nkinpark.github.io/EduFlowPlatform/5-workshop/) while documenting **LumaLearn's actual Lightsail architecture**. The application uses one Lightsail instance, Nginx, two Spring Boot services, an on-disk H2 database, and local file storage. The report website itself is published separately through GitHub Pages.
 
-## Learning objectives
+## Deployment snapshot
 
-- Understand how AWS controls identities, network access, compute resources, data, and encryption keys.
-- Practice the lab tasks recorded in the weekly worklog and explain the security purpose of each service.
-- Relate monitoring and web traffic controls to the security of a cloud application.
-
-## Practical learning path
-
-| Worklog | Topic and recorded activity |
+| Item | Documented or checked result |
 | --- | --- |
-| [Week 2]({{% relref "1-Worklog/1.2-Week2" %}}) | IAM users, roles, policies, and access management |
-| [Week 3]({{% relref "1-Worklog/1.3-Week3" %}}) | VPC structure and network security |
-| [Week 4]({{% relref "1-Worklog/1.4-Week4" %}}) | Amazon EC2 and server security |
-| [Week 6]({{% relref "1-Worklog/1.6-Week6" %}}) | Amazon S3 and data security |
-| [Week 7]({{% relref "1-Worklog/1.7-Week7" %}}) | CloudWatch metrics, logs, and alarms |
-| [Week 8]({{% relref "1-Worklog/1.8-Week8" %}}) | AWS CLI and resource management |
-| [Week 9]({{% relref "1-Worklog/1.9-Week9" %}}) | IAM permissions boundaries and effective permissions |
-| [Week 10]({{% relref "1-Worklog/1.10-Week10" %}}) | AWS WAF, Web ACLs, and rule behavior |
-| [Week 11]({{% relref "1-Worklog/1.11-Week11" %}}) | AWS KMS and encryption key management |
+| Application | [LumaLearn over HTTPS](https://34.232.188.124/) |
+| Region and compute | `us-east-1`; one Amazon Lightsail Linux instance, 2 vCPUs, 2 GB RAM, 60 GB SSD |
+| Public web pages | Home, course catalog, sign-in, and About returned HTTP `200` on 30 November 2026; [HTTP evidence](https://namp86392-star.github.io/SE196270_workshop_NamPG/evidence/lumalearn-http-2026-11-30.json) |
+| Application services | Nginx proxies to frontend `127.0.0.1:8080`; backend REST service listens on `127.0.0.1:8888` |
+| Data | H2 file database and course uploads on the instance disk |
+| Delivery | Maven builds two JARs; SCP/SSH deployment script installs them as `systemd` services |
+| Integrations | Gmail SMTP OTP and VNPay sandbox are configured; a complete test-card transaction is not yet verified |
 
-## Example exercise: IAM permissions boundaries
+The HTTP evidence checks public page availability only. The application deployment notes record role-based sign-in, private API access, OTP sending, signed sandbox checkout URL generation, and IPN signature checks; those checks were not rerun as part of the public-page check above.
 
-The [Week 9 worklog]({{% relref "1-Worklog/1.9-Week9" %}}) records a focused exercise on limiting the maximum permissions of an IAM user or role. The sequence was to study identity-based policies and permissions boundaries, configure a boundary following the [First Cloud Journey lab](https://000030.awsfcaj.com/), observe how access changes, and compare the resulting permissions with those granted by the identity policy. The recorded outcome was a clearer understanding that effective access must satisfy both the granting policy and the boundary. This illustrates the principle of least privilege.
-
-## Related learning events
-
-The [AWS Cloud and AI Day Hanoi watch party in Ho Chi Minh City]({{% relref "4-EventParticipated/even1" %}}) and [Cloud Mastery]({{% relref "4-EventParticipated/even3" %}}) are documented separately under Events. Their pages provide the event details and available photos. They are included here as related learning activities, not as evidence that the lab series was presented at either event.
-
-## Materials and result
-
-The weekly worklog pages above are the primary record of activities and outcomes; each links to its relevant First Cloud Journey lab material. The available records do not include a standalone workshop slide deck, attendance list, or demonstration video.
+{{< children description="true" >}}
